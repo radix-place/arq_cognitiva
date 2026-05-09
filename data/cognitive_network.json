@@ -1,0 +1,32 @@
+{
+  "ES1": {"dep": ["AN1", "LO1"],       "fac": ["PR1"]},
+  "NU1": {"dep": ["AN1", "LO1"],       "fac": ["PR1"]},
+  "AB1": {"dep": ["AN1", "LO1"],       "fac": ["NU1"]},
+  "LO1": {"dep": ["AN1"],              "fac": ["AB1", "CR1"]},
+  "AN1": {"dep": ["ES1", "LO1"],       "fac": ["AB1"]},
+  "PR1": {"dep": ["AN1", "LO1"],       "fac": ["ES1"]},
+  "SI1": {"dep": ["AN1", "LO1"],       "fac": ["AB1"]},
+  "CR1": {"dep": ["AN1", "SI1"],       "fac": ["LO1"]},
+
+  "AL1": {"dep": ["PR1", "LO1"],       "fac": ["AN2", "AB1"]},
+
+  "PR2": {"dep": ["PR1", "AN1", "LO1"],"fac": ["ES1"]},
+  "LO2": {"dep": ["LO1", "AN2"],       "fac": ["AB1", "CR1"]},
+  "AN2": {"dep": ["AN1", "LO1"],       "fac": ["PR2", "AB1"]},
+  "ES2": {"dep": ["ES1", "LO1"],       "fac": ["AN1", "AB1"]},
+  "NU2": {"dep": ["NU1", "LO1"],       "fac": ["AN1", "PR2"]},
+  "AB2": {"dep": ["AB1", "AN2", "LO2"],"fac": ["NU2"]},
+  "CR2": {"dep": ["CR1", "LO2", "AN2"],"fac": ["AB2"]},
+  "SI2": {"dep": ["SI1", "AN2", "LO2"],"fac": ["AB2"]},
+  "AL2": {"dep": ["AL1", "PR2", "AN2"],"fac": ["LO2"]},
+
+  "PR3": {"dep": ["PR2", "AN2", "LO2"],     "fac": ["AB2"]},
+  "LO3": {"dep": ["LO2", "AB2", "AN2"],     "fac": ["CR2"]},
+  "AN3": {"dep": ["AN2", "AB2", "SI2"],     "fac": ["LO3"]},
+  "ES3": {"dep": ["ES2", "AN2", "AB2"],     "fac": ["AN3"]},
+  "NU3": {"dep": ["NU2", "AB2", "AN2"],     "fac": ["SI2"]},
+  "AB3": {"dep": ["AB2", "AN3", "LO3"],     "fac": ["SI2"]},
+  "CR3": {"dep": ["CR2", "LO3", "SI2"],     "fac": ["AB3"]},
+  "SI3": {"dep": ["SI2", "AN3", "AB3"],     "fac": ["CR3"]},
+  "AL3": {"dep": ["AL2", "PR3", "AN3", "LO3"], "fac": ["SI3"]}
+}

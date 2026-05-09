@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Arquitectura Cognitiva como Red</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+
+<body>
+
+  <header class="hero">
+    <p class="eyebrow">Arquitectura cognitiva · S = F × D</p>
+
+    <h1>La arquitectura del pensamiento como red</h1>
+
+    <p class="lead">
+      Modelo interactivo de activaciones cognitivas, dependencias funcionales
+      y facilitaciones. La página permite explorar qué configuraciones sostienen
+      o facilitan la emergencia de cada subnodo.
+    </p>
+  </header>
+
+
+  <main>
+
+    <section class="panel theory">
+      <h2>Marco mínimo</h2>
+
+      <div class="grid-3">
+
+        <article>
+          <h3>Nodo cognitivo</h3>
+          <p>
+            Activación definida por una función cognitiva y un
+            dominio funcional. 
+          </p>
+        </article>
+
+        <article>
+          <h3>Dependencia funcional</h3>
+          <p>
+            Relación en la que la activación de un subnodo es condición mínima
+            para que otro alcance su umbral de activación.
+          </p>
+        </article>
+
+        <article>
+          <h3>Facilitación</h3>
+          <p>
+            Relación en la que una activación reduce el umbral de otra, sin ser
+            condición necesaria para su emergencia.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <section class="panel">
+      <h2>Nueve nodos de la arquitectura</h2>
+
+      <div id="nodeCards" class="cards"></div>
+    </section>
+
+
+    <section class="panel explorer">
+      <h2>Explorador de dependencias y facilitaciones</h2>
+
+      <div class="controls">
+        <label for="nodeSelect">
+          Subnodo
+          <select id="nodeSelect"></select>
+        </label>
+      </div>
+
+      <div class="selected-info" id="selectedInfo"></div>
+
+      <div class="graphs">
+
+        <article class="graph-card">
+          <h3>Dependencias hacia atrás</h3>
+          <div id="depGraph" class="graph"></div>
+        </article>
+
+        <article class="graph-card">
+          <h3>Facilitadores hacia atrás</h3>
+          <div id="facGraph" class="graph"></div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <p>
+      Versión inicial para revisión colaborativa. Basada en la red de subnodos,
+      dependencias y facilitaciones.
+    </p>
+  </footer>
+
+
+  <script src="js/cognitive_nodes.js"></script>
+  <script src="js/graph_viewer.js"></script>
+
+</body>
+</html>
